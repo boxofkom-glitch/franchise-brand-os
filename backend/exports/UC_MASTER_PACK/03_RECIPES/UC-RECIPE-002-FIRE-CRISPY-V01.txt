@@ -1,0 +1,15 @@
+Fire Crispy — Recipe Card
+=========================
+
+Recipe cost: 1.855 EUR
+Food cost ratio: 0.1872
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_rice for crunch just before service (never pre-soak).
+Dress with sweet_chili — measured portion, not free-poured.
+Top with onion.
+Plate, check visual standard against reference photo, serve immediately.

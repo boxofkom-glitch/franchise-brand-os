@@ -1,0 +1,15 @@
+Garlic Pepper — Recipe Card
+===========================
+
+Recipe cost: 3.35 EUR
+Food cost ratio: 0.27
+Status: OK
+Allergens: gluten
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_onion for crunch just before service (never pre-soak).
+Dress with garlic — measured portion, not free-poured.
+Top with coriander.
+Plate, check visual standard against reference photo, serve immediately.

@@ -1,0 +1,12 @@
+Jasmine Cold Brew — Recipe Card
+===============================
+
+Recipe cost: 0.75 EUR
+Food cost ratio: 0.2357
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Plate, check visual standard against reference photo, serve immediately.

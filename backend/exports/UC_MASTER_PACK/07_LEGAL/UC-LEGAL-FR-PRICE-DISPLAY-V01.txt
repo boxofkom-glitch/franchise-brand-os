@@ -1,0 +1,10 @@
+Fr Price Display
+================
+
+Affichage des prix TTC, visible depuis l'extérieur et sur tout support de vente (carte, marketplace, borne) — Code de la consommation art. L112-1.
+
+Source: Code de la consommation art. L112-1.
+
+STATUT: document généré automatiquement — ne constitue PAS une validation juridique. Doit être relu et validé par un humain (juriste/expert-comptable/consultant réglementation restauration) avant toute exploitation commerciale.
+
+STATUS: generated

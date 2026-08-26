@@ -1,0 +1,14 @@
+Crispy Rice Bites — Recipe Card
+===============================
+
+Recipe cost: 0.65 EUR
+Food cost ratio: 0.1589
+Status: OK
+Allergens: egg
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_rice for crunch just before service (never pre-soak).
+Dress with spicy_mayo — measured portion, not free-poured.
+Plate, check visual standard against reference photo, serve immediately.

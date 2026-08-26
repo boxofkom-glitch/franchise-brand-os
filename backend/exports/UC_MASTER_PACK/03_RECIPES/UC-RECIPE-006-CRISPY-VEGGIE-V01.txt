@@ -1,0 +1,15 @@
+Crispy Veggie — Recipe Card
+===========================
+
+Recipe cost: 1.605 EUR
+Food cost ratio: 0.162
+Status: OK
+Allergens: gluten, soy
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_onion for crunch just before service (never pre-soak).
+Dress with sweet_chili — measured portion, not free-poured.
+Top with cabbage.
+Plate, check visual standard against reference photo, serve immediately.

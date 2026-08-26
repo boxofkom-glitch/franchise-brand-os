@@ -1,0 +1,12 @@
+Sparkling Lychee — Recipe Card
+==============================
+
+Recipe cost: 0.6 EUR
+Food cost ratio: 0.1886
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Plate, check visual standard against reference photo, serve immediately.

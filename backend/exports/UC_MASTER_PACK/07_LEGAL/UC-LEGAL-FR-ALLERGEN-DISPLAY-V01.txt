@@ -1,0 +1,10 @@
+Fr Allergen Display
+===================
+
+Information sur les 14 allergènes majeurs pour chaque plat, écrite ou disponible sur demande — Règlement UE 1169/2011 (INCO), transposé en droit français.
+
+Source: Règlement UE 1169/2011.
+
+STATUT: document généré automatiquement — ne constitue PAS une validation juridique. Doit être relu et validé par un humain (juriste/expert-comptable/consultant réglementation restauration) avant toute exploitation commerciale.
+
+STATUS: generated

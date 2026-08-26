@@ -1,0 +1,7 @@
+Urban Crousty — Packaging
+=========================
+
+- primary_container: kraft_bowl_rigid (~0.28 EUR/order) — Condensation risk is high: vented lid + sauce served separately or drizzled just before sealing.
+- lid: vented_clear_lid (~0.09 EUR/order) — Matched to the primary container's condensation/stacking profile.
+- bag: kraft_delivery_bag_with_brand_sticker_seal (~0.22 EUR/order) — Delivery/click&collect carrier, brand-stickered for tamper-evidence and recognition.
+- sticker: brand_seal_sticker (~0.03 EUR/order) — Tamper-evident seal doubling as a low-cost branding touchpoint on every order.

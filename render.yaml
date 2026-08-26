@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: franchise-brand-os-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: franchise-brand-os-db
+          property: connectionString
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: ASSET_STORAGE_BACKEND
+        value: local
+
+databases:
+  - name: franchise-brand-os-db
+    plan: free

@@ -1,0 +1,14 @@
+Sesame Slaw — Recipe Card
+=========================
+
+Recipe cost: 0.21 EUR
+Food cost ratio: 0.0513
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Dress with garlic — measured portion, not free-poured.
+Top with cabbage.
+Plate, check visual standard against reference photo, serve immediately.

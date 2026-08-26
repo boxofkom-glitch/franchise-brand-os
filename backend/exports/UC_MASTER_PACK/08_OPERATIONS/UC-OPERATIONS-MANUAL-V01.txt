@@ -1,0 +1,127 @@
+Urban Crousty — Manuel Opératoire
+=================================
+
+
+## Ouverture (ouverture)
+- Vérifier températures des enceintes froides (frigo <= 4°C, congélateur <= -18°C) et consigner.
+- Contrôle visuel des stocks du jour vs. prévision de production.
+- Mise en route des équipements de cuisson, vérifier propreté depuis la fermeture.
+- Vérifier présence des affichages obligatoires (allergènes, prix, origine viandes).
+
+## Nettoyage (nettoyage)
+- Nettoyage et désinfection de tous les plans de travail ayant été en contact avec des allergènes.
+- Vidage et nettoyage des bacs à sauce.
+- Nettoyage des équipements de cuisson selon fiche fournisseur.
+- Sortie des déchets, tri sélectif si applicable localement.
+
+## Fermeture (fermeture)
+- Contrôle des températures de fin de service, consignation.
+- Rangement et étiquetage (nom produit + DLC) de tout reste conservable.
+- Vérification caisse / rapprochement commandes plateformes vs. caisse.
+- Verrouillage des accès, coupure des équipements non nécessaires la nuit.
+
+## Production — The Original (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_rice for crunch just before service (never pre-soak).
+- Dress with garlic — measured portion, not free-poured.
+- Top with cabbage.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Fire Crispy (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_rice for crunch just before service (never pre-soak).
+- Dress with sweet_chili — measured portion, not free-poured.
+- Top with onion.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Teriyaki Crunch (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add panko for crunch just before service (never pre-soak).
+- Dress with teriyaki — measured portion, not free-poured.
+- Top with carrot.
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: gluten, soy — vérifier séparation des ustensiles.
+
+## Production — Garlic Pepper (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_onion for crunch just before service (never pre-soak).
+- Dress with garlic — measured portion, not free-poured.
+- Top with coriander.
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: gluten — vérifier séparation des ustensiles.
+
+## Production — Beef Urban (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add seeds for crunch just before service (never pre-soak).
+- Dress with curry — measured portion, not free-poured.
+- Top with pickles.
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: gluten, sesame — vérifier séparation des ustensiles.
+
+## Production — Crispy Veggie (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_onion for crunch just before service (never pre-soak).
+- Dress with sweet_chili — measured portion, not free-poured.
+- Top with cabbage.
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: gluten, soy — vérifier séparation des ustensiles.
+
+## Production — Crispy Rice Bites (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_rice for crunch just before service (never pre-soak).
+- Dress with spicy_mayo — measured portion, not free-poured.
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: egg — vérifier séparation des ustensiles.
+
+## Production — Sesame Slaw (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Dress with garlic — measured portion, not free-poured.
+- Top with cabbage.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Mochi Duo (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Matcha Crunch Bar (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Add crispy_rice for crunch just before service (never pre-soak).
+- Plate, check visual standard against reference photo, serve immediately.
+- ALLERGÈNES présents: gluten — vérifier séparation des ustensiles.
+
+## Production — Iced Yuzu Tea (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Sparkling Lychee (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Jasmine Cold Brew (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Production — Still Water (production)
+- Portion base component to spec.
+- Cook/reheat protein to standard internal temperature.
+- Plate, check visual standard against reference photo, serve immediately.
+
+## Traçabilité & HACCP (haccp)
+- Réception marchandises: contrôler DLC, température livraison, intégrité emballage; consigner non-conformités.
+- Stockage: respecter la règle FIFO (premier entré, premier sorti) pour chaque référence.
+- Allergènes gérés sur cette carte: egg, gluten, sesame, soy — tenir le tableau allergènes à jour et visible en salle/en ligne.
+- Traçabilité: conserver les étiquettes fournisseurs/lots pendant la durée réglementaire locale.
+- Non-conformité: tout produit hors specs (température, DLC, aspect) est écarté et consigné, jamais servi.

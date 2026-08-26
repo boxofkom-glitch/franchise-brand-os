@@ -1,0 +1,15 @@
+The Original — Recipe Card
+==========================
+
+Recipe cost: 1.88 EUR
+Food cost ratio: 0.1897
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_rice for crunch just before service (never pre-soak).
+Dress with garlic — measured portion, not free-poured.
+Top with cabbage.
+Plate, check visual standard against reference photo, serve immediately.

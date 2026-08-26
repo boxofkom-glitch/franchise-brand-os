@@ -1,0 +1,29 @@
+Urban Crousty — Brand Guideline
+===============================
+
+{
+  "logo_concept": "Wordmark for 'Urban Crousty' in a bold condensed display typeface, paired with a single abstract geometric mark referencing crisped/charred texture — no clipart, no mascot, no decorative script.",
+  "naming_rationale": "'Urban Crousty' is short, ownable, and reads well cropped to an app icon.",
+  "voice_and_tone": {
+    "tone_words": [
+      "direct",
+      "confident",
+      "urban",
+      "a little playful"
+    ],
+    "writing_rules": [
+      "short sentences",
+      "no corporate jargon",
+      "always specific over vague"
+    ]
+  },
+  "guidelines": {
+    "logo_usage": "Never stretch, recolor outside the approved palette, or place on low-contrast backgrounds.",
+    "clear_space": "Minimum clear space = height of the wordmark's cap height on all sides.",
+    "color_usage": "Primary palette: {'primary': '#111111', 'accent': '#FF4B2B', 'neutral': '#593D2B'}",
+    "typography_usage": {
+      "display": "condensed display",
+      "body": "grotesk regular"
+    }
+  }
+}

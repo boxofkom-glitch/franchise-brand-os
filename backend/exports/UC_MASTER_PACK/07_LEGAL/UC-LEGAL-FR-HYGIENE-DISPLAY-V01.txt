@@ -1,0 +1,10 @@
+Fr Hygiene Display
+==================
+
+Affichage du dernier contrôle sanitaire (Alim'confiance) si disponible, et respect du Paquet Hygiène (HACCP) en cuisine.
+
+Source: Paquet Hygiène (CE) n°852/2004.
+
+STATUT: document généré automatiquement — ne constitue PAS une validation juridique. Doit être relu et validé par un humain (juriste/expert-comptable/consultant réglementation restauration) avant toute exploitation commerciale.
+
+STATUS: generated

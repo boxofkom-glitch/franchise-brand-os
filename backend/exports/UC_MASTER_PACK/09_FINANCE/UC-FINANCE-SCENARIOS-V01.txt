@@ -1,0 +1,44 @@
+Urban Crousty — Financial Scenarios
+===================================
+
+{
+  "conservative": {
+    "assumptions": {
+      "avg_ticket_eur": 7.44,
+      "food_cost_ratio": 0.1887,
+      "packaging_cost_per_order_eur": 0.62,
+      "label": "orders x0.8, 6% annual growth — hypothesis, not a forecast guarantee"
+    },
+    "results": {
+      "year_revenue": 152604.38,
+      "year_ebitda": -113164.34,
+      "year_ebitda_margin": -0.7416
+    }
+  },
+  "base": {
+    "assumptions": {
+      "avg_ticket_eur": 7.44,
+      "food_cost_ratio": 0.1887,
+      "packaging_cost_per_order_eur": 0.62,
+      "label": "orders x1.0, 12% annual growth — hypothesis, not a forecast guarantee"
+    },
+    "results": {
+      "year_revenue": 195707.09,
+      "year_ebitda": -94286.8,
+      "year_ebitda_margin": -0.4818
+    }
+  },
+  "ambitious": {
+    "assumptions": {
+      "avg_ticket_eur": 7.44,
+      "food_cost_ratio": 0.1887,
+      "packaging_cost_per_order_eur": 0.62,
+      "label": "orders x1.25, 18% annual growth — hypothesis, not a forecast guarantee"
+    },
+    "results": {
+      "year_revenue": 250706.53,
+      "year_ebitda": -70198.91,
+      "year_ebitda_margin": -0.28
+    }
+  }
+}

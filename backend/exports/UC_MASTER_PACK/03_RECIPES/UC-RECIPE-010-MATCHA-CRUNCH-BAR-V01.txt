@@ -1,0 +1,13 @@
+Matcha Crunch Bar — Recipe Card
+===============================
+
+Recipe cost: 0.95 EUR
+Food cost ratio: 0.2133
+Status: OK
+Allergens: gluten
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add crispy_rice for crunch just before service (never pre-soak).
+Plate, check visual standard against reference photo, serve immediately.

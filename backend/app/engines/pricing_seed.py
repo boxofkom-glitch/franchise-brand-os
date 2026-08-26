@@ -1,0 +1,111 @@
+"""Starter ingredient price table (EUR per gram, except unit items).
+
+IMPORTANT: these are rough market-estimate placeholders, not real supplier
+quotes (brief section 31/32: never silently invent a "real" price). Every
+row created from this table is stored with source="seed_estimate" so the
+UI/QA layer can flag it and a real supplier price can replace it later —
+see ingredient_prices.source and status in app/models.py.
+"""
+
+SEED_PRICES_EUR_PER_G: dict[str, float] = {
+    # proteins
+    "chicken": 0.009,
+    "beef": 0.018,
+    "beef_patty": 0.014,
+    "chicken_patty": 0.010,
+    "smash_beef": 0.015,
+    "plant_based_patty": 0.012,
+    "pork": 0.010,
+    "shrimp": 0.022,
+    "tofu": 0.006,
+    "salmon": 0.028,
+    "tuna": 0.030,
+    "lamb": 0.020,
+    "falafel": 0.006,
+    # real crousty protein formats (breaded/fried, pre-portioned)
+    "tenders": 0.011,
+    "nuggets": 0.010,
+    "cordon_bleu": 0.013,
+    "fish_pane": 0.012,
+    # bases
+    "rice": 0.0025,
+    "noodles": 0.004,
+    "salad": 0.003,
+    "coquillettes": 0.003,
+    "quinoa": 0.006,
+    "brioche_bun": 0.006,  # per unit-ish, approximated per g
+    "potato_bun": 0.005,
+    "sesame_bun": 0.006,
+    "pita": 0.004,
+    "flatbread": 0.004,
+    "rice_box": 0.0025,
+    "salad_box": 0.003,
+    # crunch
+    "panko": 0.004,
+    "crispy_onion": 0.008,
+    "crispy_rice": 0.005,
+    "seeds": 0.010,
+    "sesame": 0.012,
+    "wonton_chips": 0.006,
+    # sauces
+    "spicy_mayo": 0.006,
+    "teriyaki": 0.005,
+    "sweet_chili": 0.005,
+    "curry": 0.007,
+    "garlic": 0.006,
+    "burger_sauce": 0.006,
+    "bbq": 0.005,
+    "ketchup": 0.003,
+    "mustard": 0.004,
+    "soy_ginger": 0.005,
+    "ponzu": 0.006,
+    "sesame_dressing": 0.007,
+    "yogurt": 0.004,
+    "spicy": 0.005,
+    "soy_sucree": 0.005,
+    "algerienne": 0.007,
+    "boursin": 0.010,
+    # toppings
+    "cabbage": 0.002,
+    "carrot": 0.002,
+    "onion": 0.002,
+    "coriander": 0.010,
+    "pickles": 0.004,
+    "jalapenos": 0.010,
+    "alloco": 0.008,
+    "persil": 0.015,
+    "cheddar": 0.012,
+    "bacon": 0.016,
+    "tomato": 0.003,
+    "lettuce": 0.003,
+    "edamame": 0.008,
+    "avocado": 0.014,
+    "mango": 0.008,
+    "cucumber": 0.002,
+    "seaweed": 0.020,
+    # unit-priced items (quantity=1 "unit" — these are EUR per unit, not per gram)
+    "mochi_duo": 1.10,
+    "matcha_bar_base": 0.85,
+    "yuzu_tea_can": 0.65,
+    "lychee_soda_can": 0.60,
+    "cold_brew_can": 0.75,
+    "still_water_bottle": 0.25,
+    # universal sides catalog (real portion cost estimates, "seed_estimate")
+    "nems_x4": 1.40,
+    "nems_x6": 2.00,
+    "tenders_x2": 0.90,
+    "tenders_x4": 1.75,
+    "mozza_sticks_x4": 1.90,
+    "onion_rings": 1.20,
+    "frites_nature": 0.80,
+    "frites_cheddar": 1.30,
+    "frites_cheddar_bacon": 1.70,
+    # universal drinks catalog (canned/bottled — bought-in unit cost)
+    "soda_cola_33cl": 0.55,
+    "soda_cola_zero_33cl": 0.55,
+    "soda_orange_33cl": 0.55,
+    "soda_citron_33cl": 0.55,
+    "ice_tea_peche_33cl": 0.55,
+    "eau_plate_50cl": 0.30,
+    "eau_petillante_50cl": 0.35,
+}

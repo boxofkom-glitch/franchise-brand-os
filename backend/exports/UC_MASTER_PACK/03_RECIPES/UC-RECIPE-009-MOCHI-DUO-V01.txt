@@ -1,0 +1,12 @@
+Mochi Duo — Recipe Card
+=======================
+
+Recipe cost: 1.1 EUR
+Food cost ratio: 0.2469
+Status: OK
+Allergens: 
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Plate, check visual standard against reference photo, serve immediately.

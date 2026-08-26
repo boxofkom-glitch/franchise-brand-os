@@ -1,0 +1,15 @@
+Teriyaki Crunch — Recipe Card
+=============================
+
+Recipe cost: 1.835 EUR
+Food cost ratio: 0.1852
+Status: OK
+Allergens: gluten, soy
+
+Procedure:
+Portion base component to spec.
+Cook/reheat protein to standard internal temperature.
+Add panko for crunch just before service (never pre-soak).
+Dress with teriyaki — measured portion, not free-poured.
+Top with carrot.
+Plate, check visual standard against reference photo, serve immediately.
