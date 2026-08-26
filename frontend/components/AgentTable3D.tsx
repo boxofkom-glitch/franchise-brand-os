@@ -216,8 +216,8 @@ function AgentProp({ agentKey, color }: { agentKey: string; color: string }) {
             <meshStandardMaterial color="#3a3a3e" roughness={0.6} />
           </mesh>
           {[0.15, 0.11, 0.075, 0.04].map((r, i) => (
-            <mesh key={i} position={[0, 0, 0.001 * i]}>
-              <cylinderGeometry args={[r, r, 0.015, 24]} rotation={[Math.PI / 2, 0, 0]} />
+            <mesh key={i} position={[0, 0, 0.001 * i]} rotation={[Math.PI / 2, 0, 0]}>
+              <cylinderGeometry args={[r, r, 0.015, 24]} />
               <meshStandardMaterial color={i % 2 === 0 ? "#c94f4f" : DG_CREAM} roughness={0.7} />
             </mesh>
           ))}
